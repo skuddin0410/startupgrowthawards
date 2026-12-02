@@ -79,11 +79,21 @@ python3 build.py --base /startupgrowthawards --out /tmp/preview
 Contact Us and Nominate embed the existing Fillout forms (`forms.canadiansme.ca`). The ids are in
 `content/site.json` under `forms`. Submissions keep going wherever Fillout sends them today.
 
-## Design in one paragraph
+## Design, and the brand rules it follows
 
-"Gala night": the site is staged like an awards evening. A black stage lit by warm spotlights, gold-foil
-headings, a red carpet for calls to action, and photographs in thin offset gold frames. The 2026 winners'
-portraits move across the homepage banner, and a laurel wreath marks a winner wherever one is named.
-Brand colours are the logo's gold `#F6AA32` and red `#ED3237` on black. Type is Archivo (headings use its
-expanded width) with Instrument Serif for statements and quotes; both are self-hosted in
-`site/assets/fonts/`. Tokens are CSS variables at the top of `site/assets/css/site.css`.
+The site is built to the **Startup Growth Brand Guidelines, Edition 1 (December 2026)**. Ask the Startup
+Growth team for the PDF before changing anything visual. What the stylesheet takes from it:
+
+| Rule | In `site/assets/css/site.css` |
+|---|---|
+| Two typefaces only | Plus Jakarta Sans for headlines, numbers, buttons and labels; Inter for reading text. Self-hosted in `site/assets/fonts/`. |
+| Type scale | Titles 32–56px, subheads 20–24px, body 17–18px at 1.6, captions 14px, labels 13px capitals. Headlines track at -1.5%. |
+| Layout | Left-aligned text; reading columns stop near 70 characters (`--measure`). |
+| Palette | Ink `#111114`, Startup Red `#D7262E`, Paper `#F6F4F0`, Deep Red `#8E1A20`, Graphite `#3D3D44`, Stone `#E4E1DB`, Coral `#FF6B70`, Awards Gold `#E8A23A`. |
+| Red is an accent | Main button and short rules only. Red text on Ink switches to Coral. |
+| Awards Gold | Award names, winner marks and the one accent word in the home headline. Ink text on gold, never white. |
+| Corners | 8px buttons, 10px cards and photos, 16px large panels, fully round pills. |
+| Dark surfaces | Ink with a soft red glow from one corner for the banner, page titles and the closing panel. |
+
+The owner asked for the site to stay dark, so Ink is the page colour throughout and Paper is used only for
+the form panels. The 2026 winners' portraits move across the home page; a laurel marks a winner.

@@ -139,7 +139,7 @@ def mailto(addr):
 
 
 # ------------------------------------------------------------------ shared layout
-FONT_FILES = ["archivo-latin-wdth-normal.woff2", "instrument-serif-latin-400-italic.woff2"]
+FONT_FILES = ["plus-jakarta-sans-latin-wght-normal.woff2", "inter-latin-wght-normal.woff2"]
 
 
 def laurel_sprite():
@@ -216,7 +216,7 @@ def header(path):
 <ul>
 {chr(10).join(items)}
 </ul>
-{button(SITE['applyButton'], 'btn-gold')}
+{button(SITE['applyButton'], 'btn-red')}
 </nav>
 </div>
 </header>
@@ -258,33 +258,42 @@ def footer():
 
 
 def framed(im, cls="", lazy=True):
-    """A photograph in the thin offset gold frame used across the site."""
-    return f'<figure class="frame {cls}">{picture(im, lazy=lazy)}</figure>'
+    """A photograph with the brand's rounded corners."""
+    return f'<figure class="photo {cls}">{picture(im, lazy=lazy)}</figure>'
 
 
-def event_band(with_buttons):
+def accented(title, word):
+    """Headline with one key word picked out in Awards Gold (brand rule: one accent word at most)."""
+    t = e(title)
+    if word and e(word) in t:
+        return t.replace(e(word), f'<span class="gold">{e(word)}</span>', 1)
+    return t
+
+
+def programme_actions():
+    """The two main buttons and the event line that the live site repeated on several pages."""
     hero = SITE["hero"]
-    buttons = ""
-    if with_buttons:
-        buttons = f'<p class="band-actions">{button(hero["buttons"][0], "btn-black")} {button(hero["buttons"][1], "btn-black")}</p>'
-    return f'<div class="event-band"><div class="wrap"><p>{md(hero["event"])}</p>{buttons}</div></div>'
+    return (f'<p class="actions">{button(hero["buttons"][0], "btn-red")} {button(hero["buttons"][1], "btn-outline")}</p>\n'
+            f'<p class="event-line">{md(hero["event"])}</p>')
 
 
 def page_head(title, programme=False, lede_text=None):
-    """Title block for inner pages. programme=True repeats the awards tagline and event strip,
+    """Title block for inner pages. programme=True repeats the awards tagline, intro and buttons,
     as the live site did on About, Judging Panel, Sponsorship and Contact."""
     hero = SITE["hero"]
-    lede = ""
+    label = lede = extra = ""
     if programme:
-        lede = f'<p class="lede"><strong>{e(hero["title"])}</strong> {md(hero["text"])}</p>'
+        label = f'<p class="label">{e(hero["title"])}</p>'
+        lede = f'<p class="lede">{md(hero["text"])}</p>'
+        extra = programme_actions()
     elif lede_text:
         lede = f'<p class="lede">{md(lede_text)}</p>'
     return f"""<section class="page-head"><div class="wrap">
-<h1 class="foil">{e(title)}</h1>
+{label}
+<h1>{e(title)}</h1>
 {lede}
-</div>
-{event_band(True) if programme else ''}
-</section>"""
+{extra}
+</div></section>"""
 
 
 def form_embed(form_id, label):
@@ -301,7 +310,7 @@ def form_embed(form_id, label):
 
 # ------------------------------------------------------------------ pages
 def parade_cards(hidden=False):
-    """The winners' portraits that move across the home page banner."""
+    """The winners' portraits that move across the home page."""
     extra = ' tabindex="-1"' if hidden else ""
     out = []
     for w in WINNERS["winners"]:
@@ -319,22 +328,23 @@ def parade_cards(hidden=False):
 def page_home():
     hero, what, why, nom = SITE["hero"], HOME["what"], HOME["why"], HOME["nominate"]
     counters = "\n".join(
-        f'<div class="figure"><dt>{e(c["label"])}</dt><dd class="foil" data-count="{e(c["value"])}">{e(c["value"])}</dd></div>'
+        f'<div class="figure"><dt>{e(c["label"])}</dt><dd data-count="{e(c["value"])}">{e(c["value"])}</dd></div>'
         for c in what["counters"])
     outcomes = "\n".join(f"<li><p>{md(o)}</p></li>" for o in why["outcomes"])
     tiles = "\n".join(
         f'<li><a class="tile" href="{e(url("/apply-now/#" + c["slug"]))}">{picture(c["image"])}'
         f'<span class="tile-name">{e(c["name"])}</span></a></li>' for c in CATEGORIES["categories"])
     return f"""<section class="hero">
-<div class="wrap">
-<h1 class="foil">{e(hero['title'])}</h1>
-<div class="hero-row">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<h1>{accented(hero['title'], hero.get('titleAccent'))}</h1>
 <p class="lede">{md(hero['text'])}</p>
-<p class="actions">{button(hero['buttons'][0], 'btn-gold')} {button(hero['buttons'][1], 'btn-ghost')}</p>
+{programme_actions()}
 </div>
+{framed(what['images'][1], 'hero-photo', lazy=False)}
 </div>
 <div class="parade" role="group" aria-labelledby="parade-title">
-<h2 id="parade-title" class="wrap parade-title">{LAUREL}<span>{e(SITE['year'])} winners</span></h2>
+<div class="wrap"><h2 id="parade-title" class="label">{e(SITE['year'])} winners</h2></div>
 <div class="parade-track">
 <ul>
 {parade_cards()}
@@ -344,16 +354,16 @@ def page_home():
 </ul>
 </div>
 </div>
-{event_band(False)}
 </section>
 
-<section class="section spot">
-<div class="wrap what">
-<div class="what-copy">
+<section class="section">
+<div class="wrap split">
+<div class="prose">
 <h2>{e(what['heading'])}</h2>
-{paras(what['text'], 'big')}
+{paras(what['text'])}
+<p class="callout">{md(what['tagline'])}</p>
 </div>
-<p class="statement">{md(what['tagline'])}</p>
+{framed(what['image'])}
 </div>
 <div class="wrap">
 <dl class="figures">
@@ -362,9 +372,7 @@ def page_home():
 </div>
 </section>
 
-<div class="feature"><div class="wrap">{framed(what['image'], 'frame-wide')}</div></div>
-
-<section class="section velvet">
+<section class="section band">
 <div class="wrap split">
 <div class="prose">
 <h2>{e(why['heading'])}</h2>
@@ -377,7 +385,7 @@ def page_home():
 <ol class="outcomes">
 {outcomes}
 </ol>
-<p class="statement statement-wide">{md(why['closing'])}</p>
+<p class="callout">{md(why['closing'])}</p>
 </div>
 </section>
 
@@ -385,7 +393,7 @@ def page_home():
 <div class="wrap">
 <div class="section-head">
 <h2>{e(HOME['categories']['heading'])}</h2>
-{button(HOME['categories']['button'], 'btn-ghost')}
+{button(HOME['categories']['button'], 'btn-outline')}
 </div>
 <ul class="tiles">
 {tiles}
@@ -393,17 +401,17 @@ def page_home():
 </div>
 </section>
 
-<div class="feature"><div class="wrap">{framed(what['images'][1], 'frame-wide')}</div></div>
-
-<section class="section carpet">
-<div class="wrap split">
+<section class="section section-last">
+<div class="wrap">
+<div class="cta">
 <div class="prose">
 <h2>{e(nom['heading'])}</h2>
-<p class="big">{md(nom['text'])}</p>
-<p class="actions">{button(nom['button'], 'btn-black')}</p>
-<p class="statement">{md(nom['tagline'])}</p>
+<p>{md(nom['text'])}</p>
+<p class="actions">{button(nom['button'], 'btn-red')}</p>
+<p class="cta-note">{md(nom['tagline'])}</p>
 </div>
 {framed(nom['image'])}
+</div>
 </div>
 </section>"""
 
@@ -415,11 +423,11 @@ def page_about():
         for m in team["members"])
     im = story["images"]
     return f"""{page_head(ABOUT['title'], programme=True)}
-<section class="section spot">
+<section class="section">
 <div class="wrap split split-top">
 <div class="prose">
+<p class="label">{e(story['subheading'])}</p>
 <h2>{e(story['heading'])}</h2>
-<p class="subhead">{e(story['subheading'])}</p>
 {paras(story['text'])}
 </div>
 <div class="collage">
@@ -429,7 +437,7 @@ def page_about():
 </div>
 </div>
 </section>
-<section class="section velvet">
+<section class="section band">
 <div class="wrap">
 <h2>{e(team['heading'])}</h2>
 <ul class="team">
@@ -467,9 +475,9 @@ def page_finalists():
             inner = (f'<p class="eligibility">{md(c["eligibility"])}</p>\n<p>{md(c["description"])}</p>\n'
                      f'<p><span class="status">{e(c["status"])}</span></p>')
         groups.append(
-            f'<section class="group" id="{e(c["slug"])}">\n<h2 class="award foil">{e(c["name"])}</h2>\n{inner}\n</section>')
+            f'<section class="group" id="{e(c["slug"])}">\n<h2 class="award">{e(c["name"])}</h2>\n{inner}\n</section>')
     return f"""{page_head(FINALISTS['title'])}
-<section class="section spot">
+<section class="section">
 <div class="wrap groups">
 {chr(10).join(groups)}
 </div>
@@ -481,7 +489,7 @@ def page_winners():
         f'<li><a href="#{e(w["category"])}">{e(CAT[w["category"]]["name"])}</a></li>' for w in WINNERS["winners"])
     blocks = []
     for w in WINNERS["winners"]:
-        photos = "\n".join(f'<span class="frame">{picture(i)}</span>' for i in w["images"])
+        photos = "\n".join(f'<span class="photo">{picture(i)}</span>' for i in w["images"])
         caption = f"<figcaption>{e(w['person'])}</figcaption>" if w["person"] else ""
         bio = paras(w["bio"]) if w["bio"] else ""
         thoughts = (f"<h3>{e(w['thoughtsHeading'])}</h3>\n<blockquote>\n{paras(w['thoughts'])}\n</blockquote>"
@@ -494,7 +502,7 @@ def page_winners():
 {caption}
 </figure>
 <div class="winner-body">
-<p class="winner-award">{LAUREL}<span class="foil">{e(CAT[w['category']]['name'])}</span></p>
+<p class="winner-award">{LAUREL}<span>{e(CAT[w['category']]['name'])}</span></p>
 <h2>{e(w['company'])}</h2>
 <div class="prose">
 {paras(w['description'], 'big')}
@@ -517,9 +525,9 @@ def page_winners():
 
 def page_judging():
     return f"""{page_head(JUDGING['title'], programme=True)}
-<section class="section spot">
+<section class="section">
 <div class="wrap">
-<p class="statement statement-wide">{e(JUDGING['placeholder'])}</p>
+<p class="callout">{e(JUDGING['placeholder'])}</p>
 </div>
 </section>"""
 
@@ -534,9 +542,9 @@ def page_sponsorship():
         tiers.append(f"""<article class="tier{' tier-lead' if t['flag'] else ''}">
 <div class="tier-summary">
 <h3>{e(t['name'])}{flag}</h3>
-<p class="price foil">{e(t['price'])}</p>
+<p class="price">{e(t['price'])}</p>
 <p>{md(t['description'])}</p>
-<p>{button(t['button'], 'btn-gold')}</p>
+<p>{button(t['button'], 'btn-red')}</p>
 </div>
 <div class="tier-benefits">
 <h4>{e(t['benefitsHeading'])}</h4>
@@ -546,7 +554,7 @@ def page_sponsorship():
 </div>
 </article>""")
     return f"""{page_head(s['title'], programme=True)}
-<section class="section spot">
+<section class="section">
 <div class="wrap">
 <h2>{e(s['deliversHeading'])}</h2>
 <div class="photo-row">
@@ -554,7 +562,7 @@ def page_sponsorship():
 </div>
 </div>
 </section>
-<section class="section velvet">
+<section class="section band">
 <div class="wrap">
 <h2>{e(s['packagesHeading'])}</h2>
 <div class="tiers">
@@ -568,14 +576,14 @@ def page_apply():
     cards = "\n".join(f"""<article class="category" id="{e(c['slug'])}">
 {framed(c['image'])}
 <div class="category-body">
-<h2 class="award foil">{e(c['name'])}</h2>
+<h2 class="award">{e(c['name'])}</h2>
 <p class="eligibility">{md(c['eligibility'])}</p>
 <p>{md(c['description'])}</p>
 <p><span class="status">{e(c['status'])}</span></p>
 </div>
 </article>""" for c in CATEGORIES["categories"])
     return f"""{page_head(CATEGORIES['title'])}
-<section class="section spot section-flush">
+<section class="section section-flush">
 <div class="wrap categories">
 {cards}
 </div>
@@ -586,7 +594,7 @@ def page_nominate():
     n = NOMINATE
     steps = "\n".join(f"<li><p>{md(s)}</p></li>" for s in n["steps"])
     return f"""{page_head(n['heading'], lede_text=n['intro'])}
-<section class="section spot">
+<section class="section">
 <div class="wrap split split-top">
 <div>
 <h2>{e(n['stepsHeading'])}</h2>
@@ -597,7 +605,7 @@ def page_nominate():
 {framed(n['image'])}
 </div>
 </section>
-<section class="section velvet">
+<section class="section band">
 <div class="wrap narrow">
 {form_embed(SITE['forms']['nominate'], 'Nomination form')}
 </div>
@@ -610,7 +618,7 @@ def page_contact():
         f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["label"])}</a></li>' if s["url"]
         else f"<li>{e(s['label'])}</li>" for s in CONTACT["social"])
     return f"""{page_head(CONTACT['title'], programme=True)}
-<section class="section spot">
+<section class="section">
 <div class="wrap contact">
 <div class="contact-details">
 <h2>Email</h2>
@@ -630,7 +638,7 @@ def page_contact():
 def page_404():
     links = "\n".join(f'<li><a href="{e(url(n["url"]))}">{e(n["label"])}</a></li>' for n in SITE["nav"])
     return f"""{page_head('Page not found', lede_text='This address is not part of the Startup Growth Awards site. Try one of these pages.')}
-<section class="section spot">
+<section class="section">
 <div class="wrap">
 <ul class="contact-emails">
 {links}

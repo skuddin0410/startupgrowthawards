@@ -29,9 +29,9 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 
 ## Changed
 
-- Redesigned as a "gala night" theme chosen by the owner: dark stage, gold-foil headings, red-carpet
-  sections, framed photography. Logo, brand colours, page order and wording kept. Fonts changed from
-  Red Hat Display and Nunito to Archivo and Instrument Serif.
+- Redesigned to the Startup Growth Brand Guidelines (Edition 1, December 2026) on a dark, Ink background,
+  as the owner asked: Plus Jakarta Sans and Inter replace the old site's Red Hat Display and Nunito, and the
+  palette, buttons, labels and corner radii follow the guide. Logo, page order and wording kept.
 - Three mechanical fixes to copy: "community acknowledgment acknowledgment" (Community Partner benefits) is
   now "community acknowledgment"; the winners heading "D2Type Health Inc.," lost its trailing comma;
   "Nomination Instructions :" lost the stray space and colon.
@@ -75,3 +75,18 @@ stolen administrator login or a vulnerable plugin. Until it is switched off:
 - After the domain points at the new host, the spam addresses (`/2026/11/...`, `/2024/01/...`) return the
   404 page. Search engines drop them over the following weeks; Search Console's Removals tool speeds it up.
 - `forms.canadiansme.ca` (Fillout) is separate from WordPress and is not affected.
+
+## Where the site and the brand guidelines still differ
+
+These are content decisions, so they were left for the owner rather than changed silently.
+
+1. **Headline case.** The guide asks for sentence case ("How to raise your first round"). The page headings
+   carried over from the live site are title case ("Why the Awards Matter"). Wording was not edited.
+2. **Category images.** The guide says to avoid generic stock and light-bulb metaphors. Several of the 12
+   category images carried over from the live site are exactly that.
+3. **Event name.** The guide calls the event "CanadianSME Startup Growth Awards"; the site copy says
+   "Startup Growth Business Awards" throughout.
+4. **Paper and Ink balance.** The guide suggests mostly Paper with Ink second. The owner asked to keep the
+   site black, so it is Ink throughout.
+5. **Logo files.** The logos are the PNGs from the live site. Swap in the master files when available.
+6. **Photo credits.** The guide asks for a credit under every borrowed image. The live site has none.

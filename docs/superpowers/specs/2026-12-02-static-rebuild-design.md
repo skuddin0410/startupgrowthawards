@@ -94,3 +94,18 @@ What changed against the sections above:
 - Base text is larger (17 to 20px) and sections have roughly half as much again vertical space.
 
 Content, URLs, data files, generator interface and checks are unchanged.
+
+## Revision 2, same day: rebuilt to the brand guidelines
+
+The owner liked the dark direction but found the type too large and inconsistent, and supplied the Startup
+Growth Brand Guidelines (Edition 1, December 2026). The visual layer was rebuilt to that document:
+
+- Plus Jakarta Sans and Inter only; titles 32–56px, body 17–18px, labels 13px capitals; left-aligned;
+  reading columns near 70 characters. Archivo and Instrument Serif are gone.
+- Brand palette (Ink, Startup Red, Paper, Coral, Awards Gold and supports). Red is limited to the main button
+  and short rules; gold marks award names and winners. Gold-foil gradients, the red-carpet sections and the
+  offset gold frames from revision 1 are removed.
+- 8px buttons, 10px cards and photos, 16px panels. Ink with a red corner glow for banners.
+- Kept: the dark page, the moving row of winners' portraits, the laurel winner mark, all content and URLs.
+
+Differences between the carried-over content and the guide are listed in docs/migration-notes.md.
