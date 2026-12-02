@@ -331,9 +331,9 @@ def page_home():
         f'<div class="figure"><dt>{e(c["label"])}</dt><dd data-count="{e(c["value"])}">{e(c["value"])}</dd></div>'
         for c in what["counters"])
     outcomes = "\n".join(f"<li><p>{md(o)}</p></li>" for o in why["outcomes"])
-    tiles = "\n".join(
-        f'<li><a class="tile" href="{e(url("/apply-now/#" + c["slug"]))}">{picture(c["image"])}'
-        f'<span class="tile-name">{e(c["name"])}</span></a></li>' for c in CATEGORIES["categories"])
+    categories = "\n".join(
+        f'<li><a href="{e(url("/apply-now/#" + c["slug"]))}">{e(c["name"])}</a></li>'
+        for c in CATEGORIES["categories"])
     return f"""<section class="hero">
 <div class="wrap hero-grid">
 <div class="hero-copy">
@@ -390,13 +390,13 @@ def page_home():
 </section>
 
 <section class="section">
-<div class="wrap">
-<div class="section-head">
+<div class="wrap index">
+<div class="index-head">
 <h2>{e(HOME['categories']['heading'])}</h2>
-{button(HOME['categories']['button'], 'btn-outline')}
+<p class="actions">{button(HOME['categories']['button'], 'btn-outline')}</p>
 </div>
-<ul class="tiles">
-{tiles}
+<ul class="index-list">
+{categories}
 </ul>
 </div>
 </section>

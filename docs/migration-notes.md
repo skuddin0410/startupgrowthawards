@@ -40,7 +40,7 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 
 ## Added
 
-- Homepage: the 2026 winners' portraits moving across the banner, and the 12 categories as a grid under
+- Homepage: the 2026 winners' portraits moving across the banner, and the 12 categories as a plain linked list under
   "Meet All Categories of Impact". Both use content that was already on other pages.
 - Finalists: a "Winner" tag on the entry that won each category, linking to the Winners page.
 - Page titles, meta descriptions, link-preview image, image alt text, a 404 page.
