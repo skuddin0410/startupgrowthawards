@@ -326,7 +326,7 @@ def parade_cards(hidden=False):
 
 
 def page_home():
-    hero, what, why, nom = SITE["hero"], HOME["what"], HOME["why"], HOME["nominate"]
+    hero, what, why = SITE["hero"], HOME["what"], HOME["why"]
     counters = "\n".join(
         f'<div class="figure"><dt>{e(c["label"])}</dt><dd data-count="{e(c["value"])}">{e(c["value"])}</dd></div>'
         for c in what["counters"])
@@ -401,7 +401,13 @@ def page_home():
 </div>
 </section>
 
-<section class="section section-last">
+{nominate_cta()}"""
+
+
+def nominate_cta():
+    """The closing "nominate" panel, shared by the home and About pages."""
+    nom = HOME["nominate"]
+    return f"""<section class="section section-last">
 <div class="wrap">
 <div class="cta">
 <div class="prose">
@@ -417,11 +423,19 @@ def page_home():
 
 
 def page_about():
-    story, team = ABOUT["story"], ABOUT["team"]
+    story, team, mag, values, glance = ABOUT["story"], ABOUT["team"], ABOUT["magazine"], ABOUT["values"], ABOUT["glance"]
     members = "\n".join(
         f'<li class="member">{framed(m["image"])}<h3>{e(m["name"])}</h3><p>{e(m["role"])}</p></li>'
         for m in team["members"])
     im = story["images"]
+    pillars = "\n".join(f'<li class="card"><h3>{e(x["name"])}</h3><p>{md(x["text"])}</p></li>' for x in mag["pillars"])
+    traits = "\n".join(f'<li class="card"><h3>{e(x["name"])}</h3><p>{md(x["text"])}</p></li>' for x in values["traits"])
+    counts = {"categories": len(CATEGORIES["categories"]),
+              "finalists": sum(len(g["entries"]) for g in FINALISTS["groups"]),
+              "winners": len(WINNERS["winners"])}
+    stats = "\n".join(
+        f'<li><a class="stat" href="{e(url(x["url"]))}"><span class="stat-number">{counts[x["count"]]}</span>'
+        f'<span class="stat-label">{e(x["label"])}</span></a></li>' for x in glance["items"])
     return f"""{page_head(ABOUT['title'], programme=True)}
 <section class="section">
 <div class="wrap split split-top">
@@ -439,12 +453,40 @@ def page_about():
 </section>
 <section class="section band">
 <div class="wrap">
+<div class="prose">
+<h2>{e(mag['heading'])}</h2>
+<p class="subhead">{e(mag['tagline'])}</p>
+{paras(mag['text'])}
+<p class="callout">{md(mag['missionLine'])}</p>
+</div>
+<ul class="cards cards-3">
+{pillars}
+</ul>
+</div>
+</section>
+<section class="section">
+<div class="wrap">
+<h2>{e(values['heading'])}</h2>
+<ul class="cards cards-4">
+{traits}
+</ul>
+</div>
+<div class="wrap glance">
+<h2>{e(glance['heading'])}</h2>
+<ul class="stats">
+{stats}
+</ul>
+</div>
+</section>
+<section class="section band">
+<div class="wrap">
 <h2>{e(team['heading'])}</h2>
 <ul class="team">
 {members}
 </ul>
 </div>
-</section>"""
+</section>
+{nominate_cta()}"""
 
 
 def winner_key(company):

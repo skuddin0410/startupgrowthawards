@@ -73,5 +73,68 @@
         }
       }
     ]
+  },
+  "magazine": {
+    "heading": "About Startup Growth Magazine",
+    "tagline": "Canada’s Premier Startup & Scale-Up Magazine",
+    "text": [
+      "A digital-first publication for founders, innovators and growth-driven business leaders. Built on the credibility of CanadianSME Small Business Magazine, Startup Growth covers the full startup journey: from ideation and validation to rapid scaling and market expansion."
+    ],
+    "missionLine": "Founder stories, funding news and practical tools to help Canadian startups launch, raise and scale.",
+    "pillars": [
+      {
+        "name": "Mission",
+        "text": "Amplify breakthrough ideas, connect founders with opportunity and celebrate the bold thinkers building tomorrow’s companies."
+      },
+      {
+        "name": "Platform",
+        "text": "Magazine, website, Founder Brief newsletter, Startup Growth Podcast and the CanadianSME Startup Growth Awards."
+      },
+      {
+        "name": "Promise",
+        "text": "Practical, trustworthy coverage that helps founders make better decisions, from first idea to scale."
+      }
+    ]
+  },
+  "values": {
+    "heading": "What We Stand For",
+    "traits": [
+      {
+        "name": "Ambitious",
+        "text": "We celebrate bold founders and big goals."
+      },
+      {
+        "name": "Practical",
+        "text": "Every story leaves something to use: a number, a program, a deadline."
+      },
+      {
+        "name": "Credible",
+        "text": "Sourced facts, named experts, clearly labelled sponsors."
+      },
+      {
+        "name": "Connected",
+        "text": "We bring founders, investors and mentors into one community."
+      }
+    ]
+  },
+  "glance": {
+    "heading": "The 2026 Awards at a Glance",
+    "items": [
+      {
+        "label": "Award categories",
+        "url": "/apply-now/",
+        "count": "categories"
+      },
+      {
+        "label": "Finalists",
+        "url": "/finalists/",
+        "count": "finalists"
+      },
+      {
+        "label": "Winners",
+        "url": "/winners/",
+        "count": "winners"
+      }
+    ]
   }
 }

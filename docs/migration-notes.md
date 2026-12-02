@@ -46,6 +46,13 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 - Page titles, meta descriptions, link-preview image, image alt text, a 404 page.
 - A "form not loading?" line under each embedded form, and an "Email" heading on Contact Us.
 - Judging Panel: "The judging panel has not been published on this page yet."
+- About Us, added on the owner's request (2 December 2026). Nothing here was written from scratch:
+  - "About Startup Growth Magazine": the tagline, the "who we are" paragraph, the mission line and the
+    Mission / Platform / Promise statements, word for word from the brand guidelines (pages 3 and 4).
+  - "What We Stand For": the four brand traits and their one-line descriptions (brand guidelines, page 6).
+  - "The 2026 Awards at a Glance": counts of categories, finalists and winners, calculated from the data
+    files and linked to those pages. They update themselves when the data changes.
+  - The "Nominate a Canadian Startup Leader" panel from the home page, repeated at the foot of the page.
 
 ## Questions for the owner
 
