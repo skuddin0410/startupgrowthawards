@@ -1,0 +1,139 @@
+{
+  "name": "Startup Growth Awards",
+  "year": "2026",
+  "url": "https://startupgrowthawards.ca",
+  "logo": {
+    "src": "logo.png",
+    "alt": "Startup Growth Awards 2026",
+    "w": 492,
+    "h": 260
+  },
+  "logoLight": {
+    "src": "logo-light.png",
+    "alt": "Startup Growth Awards 2026",
+    "w": 1508,
+    "h": 720
+  },
+  "topEmails": [
+    "tac@canadiansme.ca",
+    "raoof@canadiansme.ca"
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Us",
+      "url": "/about-us/"
+    },
+    {
+      "label": "Finalists",
+      "url": "/finalists/"
+    },
+    {
+      "label": "Winners",
+      "url": "/winners/"
+    },
+    {
+      "label": "Judging Panel",
+      "url": "/judging-panel/"
+    },
+    {
+      "label": "Sponsorship Options",
+      "url": "/sponsorship-options/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/contact-us/"
+    }
+  ],
+  "applyButton": {
+    "label": "Apply Now",
+    "url": "/apply-now/"
+  },
+  "hero": {
+    "title": "Canada’s Premier Startup Awards Program",
+    "text": "Recognizing the founders, innovators, and ecosystem builders who are shaping Canada’s innovation economy one breakthrough at a time.",
+    "event": "Join us in person for the Startup Growth Awards at the [AGAZ Summit](https://agazsummit.com/).",
+    "buttons": [
+      {
+        "label": "Apply Now",
+        "url": "/apply-now/"
+      },
+      {
+        "label": "Become a Sponsor",
+        "url": "/sponsorship-options/"
+      }
+    ]
+  },
+  "footer": {
+    "about": "The Startup Growth Business Awards was born from a simple observation: Canada has no shortage of extraordinary startup founders. What it has lacked is a national stage built specifically to celebrate them. Startup Growth Magazine was launched to fill that gap — to be the media platform that speaks the language of founders, tells their stories honestly, and amplifies their voices to the investors, partners, and customers who need to hear from them.",
+    "exploreHeading": "Explore",
+    "explore": [
+      {
+        "label": "Home",
+        "url": "/"
+      },
+      {
+        "label": "About Us",
+        "url": "/about-us/"
+      },
+      {
+        "label": "Apply Now",
+        "url": "/apply-now/"
+      },
+      {
+        "label": "Nominate",
+        "url": "/nominate/"
+      },
+      {
+        "label": "Sponsorship Options",
+        "url": "/sponsorship-options/"
+      },
+      {
+        "label": "Contact Us",
+        "url": "/contact-us/"
+      }
+    ],
+    "contactHeading": "Contact Us",
+    "emails": [
+      "tac@canadiansme.ca",
+      "amanda@canadiansme.ca",
+      "raoof@canadiansme.ca"
+    ],
+    "socialHeading": "Social Links",
+    "social": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/startup-growth-magazine"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/people/Startup-Growth-Business-Magazine/61586443961756/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/startupgrowthmagazine/"
+      },
+      {
+        "label": "Youtube",
+        "url": ""
+      },
+      {
+        "label": "Twitter",
+        "url": ""
+      }
+    ],
+    "copyright": "All Rights Reserved. © Copyright 2026. Startup Growth Business Awards",
+    "legal": [
+      "Privacy Policy"
+    ]
+  },
+  "forms": {
+    "domain": "forms.canadiansme.ca",
+    "script": "https://server.fillout.com/embed/v1/",
+    "contact": "5fNMtwjWRAus",
+    "nominate": "cmWzSybjNhus"
+  }
+}

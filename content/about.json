@@ -1,0 +1,77 @@
+{
+  "title": "About Us",
+  "story": {
+    "heading": "Built for the Builders",
+    "subheading": "Our Story",
+    "text": [
+      "The Startup Growth Business Awards was born from a simple observation: Canada has no shortage of extraordinary startup founders. What it has lacked is a national stage built specifically to celebrate them.",
+      "Startup Growth Magazine was launched to fill that gap to be the media platform that speaks the language of founders, tells their stories honestly, and amplifies their voices to the investors, partners, and customers who need to hear from them.",
+      "The Startup Growth Business Awards is the natural extension of that mission. It takes our commitment to the founder community one step further: from telling stories to making history."
+    ],
+    "images": [
+      {
+        "src": "about-event-team.webp",
+        "alt": "Four people at an anniversary event in front of a balloon display",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "about-startup-growth-magazine-cover.webp",
+        "alt": "Cover of Startup Growth magazine",
+        "w": 1236,
+        "h": 1600
+      },
+      {
+        "src": "about-canadiansme-magazine-cover.webp",
+        "alt": "Cover of CanadianSME Small Business Magazine, June 2026",
+        "w": 1236,
+        "h": 1600
+      }
+    ]
+  },
+  "team": {
+    "heading": "Meet the Team",
+    "members": [
+      {
+        "name": "SK Uddin",
+        "role": "Founder",
+        "image": {
+          "src": "team-sk-uddin.webp",
+          "alt": "Portrait of SK Uddin",
+          "w": 1080,
+          "h": 1080
+        }
+      },
+      {
+        "name": "Tehmina A Chaudhry",
+        "role": "Editorial Director",
+        "image": {
+          "src": "team-tehmina-a-chaudhry.webp",
+          "alt": "Portrait of Tehmina A Chaudhry",
+          "w": 1200,
+          "h": 1200
+        }
+      },
+      {
+        "name": "Hammad Siddiqui",
+        "role": "Executive Director",
+        "image": {
+          "src": "team-hammad-siddiqui.webp",
+          "alt": "Portrait of Hammad Siddiqui",
+          "w": 1511,
+          "h": 1512
+        }
+      },
+      {
+        "name": "Raoof Uddin Shaik",
+        "role": "Admin Manager",
+        "image": {
+          "src": "team-raoof-uddin-shaik.webp",
+          "alt": "Portrait of Raoof Uddin Shaik",
+          "w": 400,
+          "h": 400
+        }
+      }
+    ]
+  }
+}

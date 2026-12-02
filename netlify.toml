@@ -1,0 +1,3 @@
+# Netlify: publish the committed site/ folder as-is. There is no build step.
+[build]
+  publish = "site"

@@ -1,0 +1,294 @@
+{
+  "title": "Winners",
+  "winners": [
+    {
+      "category": "startup-founder-of-the-year",
+      "company": "Kepler Communications",
+      "description": [
+        "Kepler is providing real-time, continuous connectivity for space, making space-generated data instantaneously accessible and empowering humanity to become a spacefaring civilization.",
+        "We are delivering on-orbit data at lightspeed with a constellation of satellites designed to act as Internet exchange points for space-to-space data relay.",
+        "Headquartered in downtown Toronto, Kepler is vertically integrated with an in-house production facility, designing and deploying a hybrid optical constellation to modernize communications to missions in LEO and beyond."
+      ],
+      "images": [
+        {
+          "src": "winner-kepler-communications.webp",
+          "alt": "Mina Mitry, CEO & Co-Founder of Kepler Communications",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Mina Mitry, CEO & Co-Founder of Kepler Communications",
+      "bio": [
+        "Focused on expanding the Internet into space to benefit people and the planet. I build, launch, and operate satellites equipped with laser communications and onboard compute (GPUs and CPUs) to move and process data in real time."
+      ],
+      "thoughtsHeading": "",
+      "thoughts": [],
+      "adviceHeading": "",
+      "advice": []
+    },
+    {
+      "category": "emerging-startup-award",
+      "company": "AlloWide Health Inc.",
+      "description": [
+        "AlloWide Health Inc. is a Canadian life-sciences company developing innovative technologies designed to improve the preparation, performance, and clinical use of tissue grafts in regenerative medicine. The company is advancing its lead technology, AlloWide Buffer, alongside a growing pipeline of tissue-engineering and healthcare innovations. Through collaborations with clinicians, researchers, hospitals, universities, and industry partners, AlloWide is working toward bringing Canadian innovation to patients and healthcare markets globally."
+      ],
+      "images": [
+        {
+          "src": "winner-allowide-health-inc.webp",
+          "alt": "Ehsan Velayati, Founder and CEO of AlloWide Health Inc.",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Ehsan Velayati, Founder and CEO of AlloWide Health Inc.",
+      "bio": [
+        "Ehsan Velayati is the Founder and CEO of AlloWide Health Inc., a Canadian biotechnology and medical technology company focused on advancing solutions in regenerative medicine and tissue transplantation. He leads AlloWide’s strategy, commercialization, partnerships, and fundraising, working alongside scientific, clinical, and industry experts to translate innovative technologies into practical healthcare solutions."
+      ],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "Receiving this recognition is deeply meaningful to our entire team. Building a life-sciences company requires persistence, scientific discipline, collaboration, and the willingness to continue moving forward through uncertainty. I view this award not only as recognition of what we have accomplished so far, but also as encouragement to continue building, learning, and creating technologies that can make a meaningful difference in healthcare. I am especially grateful to our team, advisors, collaborators, investors, and partners who have supported AlloWide throughout this journey."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "My advice to founders is to stay committed to the problem you are trying to solve, while remaining flexible about how you solve it. Surround yourself with people who know more than you do, listen carefully to customers and experts, and never underestimate the importance of persistence. Building a meaningful company is rarely a straight path, but every challenge can become part of the foundation for the next stage of growth."
+      ]
+    },
+    {
+      "category": "startup-women-of-the-year-award",
+      "company": "Willful",
+      "description": [
+        "Willful makes it easy for Canadians to create a legal will and estate planning documents online. Willful’s platform was developed alongside leading estate lawyers, with pricing starting at $129. Since launching in 2017, Willful has created over 500,000 documents for customers in 10 provinces. Kevin Oulds and Erin Bury started Willful after the death of a loved one highlighted how difficult it is to wrap up someone’s life."
+      ],
+      "images": [
+        {
+          "src": "winner-willful.webp",
+          "alt": "Erin Bury, Co-founder and CEO of Willful",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Erin Bury, Co-founder and CEO of Willful",
+      "bio": [
+        "Named one of The Globe & Mail’s Changemakers in 2025, Erin Bury is an entrepreneur, startup advisor. and a former marketer and technology journalist. Erin is the co-founder and CEO at online estate planning platform Willful, where she drives the company’s mission to ensure every Canadian has a will. Erin secured a deal for the company on TV’s Dragons’ Den in December 2021 Erin is also a columnist at The Globe and Mail, where she writes about parenting and personal finance. She is also a board member for Save the Children Canada. She lives in Prince Edward County, Ontario with her husband and two young daughters."
+      ],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "I am absolutely honoured to win this award. My husband and I have been growing Willful for almost a decade, and we’re so proud of what we’ve achieved in that time, from building an amazing fully remote team across Canada, to helping hundreds of thousands of Canadians complete their estate plans, to directing thousands of legacy gifts to Canadian charities. This award is recognition for all the hours spent working towards our mission, and it’s proof that no business is an overnight success. Thank you very much!"
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "My biggest advice is to ensure you have people around you to support you as you grow your business. Being a founder can be a lonely journey, since you can’t always share the challenges and frustrations with your team, your investors, or your customers. At Willful we have an amazing group of advisors, and I’m also part of a CEO Forum group. I also have two amazing business coaches who help with my personal growth at the business. And of course, my husband and co-founder Kevin who has been on this journey with me the whole time, and my amazing mom, who has been a constant cheerleader. Build your supporter group early and reach out to them often."
+      ]
+    },
+    {
+      "category": "excellence-in-tech-ai-award",
+      "company": "D2Type Health Inc.",
+      "description": [
+        "D2Type Health is building a clinically validated, AI-enabled diabetes and cardiometabolic care platform that supports people beyond the clinic visit. The platform combines personalized lifestyle guidance, AI-enabled support, and human coaching, while helping care teams stay connected to patients between visits."
+      ],
+      "images": [
+        {
+          "src": "winner-d2type-health-inc.webp",
+          "alt": "Ameneh Madjd, Co-Founder and COO of D2Type Health Inc.",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Ameneh Madjd, Co-Founder and COO of D2Type Health Inc.",
+      "bio": [
+        "Dr. Ameneh Madjd is Co-Founder and COO of D2Type Health Inc., a Vancouver-based digital health company focused on improving type 2 diabetes and cardiometabolic care. With a background in pharmacy, clinical nutrition, and research, she is passionate about turning clinical evidence into practical solutions that can improve everyday care."
+      ],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "We’re very grateful for this recognition. It means a great deal to our team and reflects the work, persistence, and shared commitment behind D2Type. We’re especially thankful to see our efforts to make diabetes care more practical, continuous, and scalable being recognized."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "Stay close to the problem you’re trying to solve and to the people you’re solving it for. Building a company comes with many unexpected turns, but listening carefully, learning quickly, and staying focused on meaningful impact can make all the difference."
+      ]
+    },
+    {
+      "category": "community-impact-award",
+      "company": "DoorStep Dental Inc.",
+      "description": [
+        "DoorStep Dental Inc. is a mobile dental hygiene company based in Kingston, Ontario. We bring professional preventive oral care directly to patients — their living room, their retirement residence, their workplace.",
+        "We started this company because we kept running into the same problem: the care exists, but too many people can’t reach it. Transportation, mobility, age, disability, anxiety, packed schedules — life gets in the way. So instead of asking patients to overcome those barriers, we decided to remove them. We pack up the full clinical setup and bring it to the doorstep.",
+        "Our mission is simple: make preventive oral healthcare accessible, convenient, and dignified. Everyone deserves a healthy mouth, no matter their postal code."
+      ],
+      "images": [
+        {
+          "src": "winner-doorstep-dental-inc.webp",
+          "alt": "DoorStep Dental Inc.",
+          "w": 1200,
+          "h": 1200
+        },
+        {
+          "src": "winner-doorstep-dental-inc-2.webp",
+          "alt": "DoorStep Dental Inc.",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "",
+      "bio": [],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "This award means a lot to us — not just as a business milestone, but because it says accessible healthcare matters.",
+        "When we started DoorStep Dental, it came from a frustration we’d seen over and over: people going without basic dental hygiene care, not because the care didn’t exist, but because they couldn’t get to it. A senior in a retirement residence. A shift worker who can’t take time off. A family in a rural town with no clinic nearby.",
+        "Our answer was to stop asking patients to come to us, and go to them instead. We turn living rooms and residence rooms into real clinical spaces — same equipment, same standard of care, just without the barriers.",
+        "What this award tells us is that a business can grow and do good at the same time. Every patient we reach who might otherwise have gone without care reminds us why we started.",
+        "We hope our story nudges other founders to ask a different question — not just “what can I sell?” but “who’s being left out, and how do I reach them?”"
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "Start before you’re ready. You’ll never have all the answers, all the money, or the perfect plan — and waiting for them just costs you time.",
+        "Talk to your customers early, and actually listen. Our business today doesn’t look exactly like the one we pictured on day one, and that’s a good thing. Real feedback will reshape your idea into something better.",
+        "And show up. Every day. Build relationships, ask for help when you need it, celebrate the small wins, and keep going when progress feels slow. That’s the unglamorous stuff that actually builds a company. It doesn’t have to start big to become something that matters."
+      ]
+    },
+    {
+      "category": "startup-of-the-year-sme",
+      "company": "Cinareo",
+      "description": [
+        "Cinareo Solutions is a SaaS capacity planning platform for enterprise contact centres. We help planning teams answer the questions their executives actually ask: how many people do we need, where, when, and what happens to service and cost if the assumptions change. Most large contact centres still plan their workforce in spreadsheets – fragile, undocumented, and full of complex formulas. It works right up until something changes: a new line of business, a site closure, a volume shift, a budget cycle that arrives three weeks early.",
+        "Cinareo replaces that by connecting to the workforce management systems organizations already run, so planning sits alongside existing operations rather than replacing them. The platform stands out as a game-changing solution that automates and democratizes best practices in workforce capacity planning. By codifying these practices, we make advanced planning accessible to organizations of all sizes, ensuring they can efficiently manage resources, forecast demand, and enhance service delivery."
+      ],
+      "images": [
+        {
+          "src": "winner-cinareo.webp",
+          "alt": "Cinareo",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "",
+      "bio": [],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "This award means a great deal, and not just to me. It belongs to a very small team who routinely take on more than their share and do it well.",
+        "For a small company, growth is mostly an exercise in credibility. You’re asking organizations many times your size to bet part of their operation on you, and they’re right to ask hard questions. Every bit of growth we’ve had came from someone deciding to answer those questions in our favour – and then defending that choice internally.",
+        "So this award reads to me less as a verdict on us and more as evidence that the bet paid off for them. That matters more. My thanks go to the team, and to the customers who took the risk first."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "The first thing that comes to mind is this: **the thing that makes you feel unqualified may be the whole advantage.** I came into workforce management from user-centred design. No industry pedigree, no decades of operational background. But this was actually the reason we built something meaningfully different from what already existed. So consider that when you are diving into the unknown.",
+        "The second thing I would say is: **talk to customers past the point of comfort.** Not to have your idea confirmed, but to find out what they’re quietly working around or what pain point or challenge they are trying to solve and make that one of your priority roadmap items. Building something user-centric is an important key to success.",
+        "And take every win when it comes!"
+      ]
+    },
+    {
+      "category": "immigrant-founder-award",
+      "company": "miRoncol Health",
+      "description": [
+        "Pioneering the translation of miRNA(microRNA) science into preventive health, miRoncol Health is a Canadian healthtech company combining miRNA intelligence and AI for early disease screening. The discovery of miRNA and its fundamental role in gene regulation was recognized with the 2024 Nobel Prize in Physiology or Medicine.",
+        "At the forefront of turning this science into real-world applications, miRoncol’s first commercial service, miCheckup, is an AI-powered blood test that analyzes miRNA patterns for signals associated with multiple cancers.",
+        "Cancer is the first application, but not the endpoint. The longer-term vision is to use non-invasive testing and AI to analyze miRNAs for screening across multiple chronic diseases, helping people understand changes in their health earlier and take action sooner."
+      ],
+      "images": [
+        {
+          "src": "winner-mironcol-health.webp",
+          "alt": "Victoria Xu, Co-Founder and CEO of miRoncol Health",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Victoria Xu, Co-Founder and CEO of miRoncol Health",
+      "bio": [
+        "Victoria Xu is the Co-Founder and CEO of miRoncol Health, a Canadian healthtech company advancing preventive health through miRNA intelligence and AI. An immigrant from China, Victoria built a global career in technology before transitioning from the corporate world to entrepreneurship in Canada. She is also an active angel investor with the Capital Angel Network and has supported women-led startups through SheBoot. In 2025, she was recognized by the City of Ottawa with an Immigrant Entrepreneur Award for her contributions to the local innovation ecosystem."
+      ],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "Winning the Immigrant Founder Award has special meaning to me because Canada is where I found the confidence and opportunity to make the transition from a corporate career to entrepreneurship.",
+        "Canada’s social safety net, including universal healthcare, gives people a foundation that can make taking entrepreneurial risks less daunting. Equally important to me has been Canada’s inclusive and accommodating culture. As a newcomer, I felt that I could belong, contribute and dare to dream bigger.",
+        "I also hope this recognition can help challenge stereotypes about immigrants. Newcomers don’t arrive empty-handed — they bring transferable skills, professional experience, global perspectives and networks that can contribute to Canada’s economy and innovation ecosystem. Given the opportunity and support to participate, immigrant founders can build companies, create jobs and give back to the communities that welcomed them.",
+        "I hope this award encourages more immigrant founders to see what is possible and encourages others to see the potential they bring."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "**Dream big. Don’t let your background define the size of your ambition.**",
+        "This is especially important for newcomers. When you arrive in a new country, you may have to rebuild your network, learn a new ecosystem and establish credibility again. That can make you feel as though you need to start smaller. You don’t.",
+        "Canada gives us the opportunity to dream big. Bring the skills and experiences you already have, stay open to learning, build relationships, and contribute to the community around you.",
+        "Entrepreneurship will always involve uncertainty, but don’t wait until you feel completely ready. Take the opportunity, keep learning, and have the courage to build something meaningful."
+      ]
+    },
+    {
+      "category": "ecosystem-builder-award",
+      "company": "York Entrepreneurship Development Institute (YEDI)",
+      "description": [
+        "The York Entrepreneurship Development Institute (YEDI) is a Canadian charitable organization dedicated to entrepreneurship education, training and business development. Since 2013, YEDI has supported entrepreneurs through structured academic programs, mentorship, practical business training and access to resources and funding opportunities. YEDI works with entrepreneurs at different stages of development and across industries, helping them build stronger business models, develop practical skills and create sustainable ventures."
+      ],
+      "images": [
+        {
+          "src": "winner-york-entrepreneurship-development-institute-yedi.webp",
+          "alt": "Dr. Marat Ressin, President of the York Entrepreneurship Development Institute (YEDI)",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "Dr. Marat Ressin, President of the York Entrepreneurship Development Institute (YEDI)",
+      "bio": [
+        "Dr. Marat Ressin is the President of the York Entrepreneurship Development Institute (YEDI) and Founder of MaRS Group. He holds a PhD in Economics, specializing in small business crisis management, and brings more than 20 years of international experience in business and real estate development. Throughout his career, he has helped grow, restructure and rehabilitate more than 30 businesses across a variety of industries. His work focuses on entrepreneurship, small business growth, investment and strengthening the startup ecosystem."
+      ],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "“Being recognized as a finalist for the Ecosystem Builder Award is a meaningful honour because it reflects the work that goes far beyond any one individual. YEDI has spent more than a decade building an ecosystem where entrepreneurs can access education, mentorship, resources and meaningful connections.",
+        "For me, this recognition belongs to our entire community — our team, faculty, mentors, partners, alumni and, most importantly, the entrepreneurs who continue to build, innovate and contribute to Canada’s economy. Their growth and success are what make this work meaningful.”"
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "“My advice to startup founders is to never stop learning and never be afraid to ask for help. A strong idea is only the beginning. Building a sustainable business requires discipline, the right knowledge, a clear understanding of your market and a network of people who can challenge and support you.",
+        "Surround yourself with experienced mentors, listen carefully to your customers and be prepared to adapt. Entrepreneurship will always involve uncertainty, but every challenge is also an opportunity to learn, improve and build something stronger.”"
+      ]
+    },
+    {
+      "category": "peoples-choice-award",
+      "company": "Cansulta",
+      "description": [
+        "Cansulta is an award-winning curated consulting hub connecting business leaders, entrepreneurs, and executives with 225+ vetted experts in strategy, marketing, finance, HR, and operations. Founded in 2020, Cansulta makes expertise accessible through short consultations, guided matching, fixed-scope solutions, business diagnostics, education, and AI-supported tools. Unlike open marketplaces, every consultant completes a rigorous five-step vetting process. Cansulta helps startups, small and mid-sized businesses, nonprofits, and other organizations solve problems, operate smarter and scale sustainably—without the cost or complexity of a traditional consulting firm."
+      ],
+      "images": [
+        {
+          "src": "winner-cansulta.webp",
+          "alt": "Cansulta",
+          "w": 802,
+          "h": 802
+        }
+      ],
+      "person": "",
+      "bio": [],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "Winning the People’s Choice Award for Most Innovative Startup is especially meaningful because it reflects the support of the broader startup community. We built Cansulta around a simple belief: world-class expertise shouldn’t be reserved for the biggest organizations with the biggest budgets. This recognition validates our work to make consulting more accessible, flexible and human, while maintaining high standards for quality. I’m deeply grateful to everyone who voted, to the judges and organizers, and to our consultants, clients, partners, contributors and team members who’ve helped bring this vision to life."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "Don’t confuse interest with demand. Test early, watch what people actually do and be willing to change course faster than feels comfortable. Hold tightly to the problem you’re solving and the values guiding you, but stay flexible about the product, price, audience and route to market. And don’t try to build alone: the right expert, partner or honest conversation at the right moment can save months of effort and help you make a much better decision."
+      ]
+    },
+    {
+      "category": "most-impactful-startup-award",
+      "company": "Wiremi",
+      "description": [
+        "Wiremi is a Canadian cross-border fintech platform that digitizes traditional community savings circles (ROSCAs) to build inclusive, portable financial identities for newcomers, gig workers, and diaspora communities. By tracking everyday cultural savings behaviors such as on-time circle contributions Wiremi converts informal trust into a verifiable Community Credit score. This alternative credit framework bridges the gap to mainstream financial services, allowing credit-invisible individuals to seamlessly prove their reliability to landlords, employers, and lenders across borders."
+      ],
+      "images": [
+        {
+          "src": "winner-wiremi.webp",
+          "alt": "Wiremi",
+          "w": 1200,
+          "h": 1200
+        }
+      ],
+      "person": "",
+      "bio": [],
+      "thoughtsHeading": "Thoughts on Winning the Startup Growth National Business Award",
+      "thoughts": [
+        "We are deeply honored to receive the Startup Growth National Business Award for Most Impactful Startup. For Wiremi, impact means dismantling the structural barriers that keep hardworking newcomers and diaspora communities credit-invisible. Having navigated these hurdles firsthand, we built this platform to prove that informal community trust is a highly bankable asset. This award is a testament to the resilience of our users and a clear signal that the future of finance must be inclusive, accessible, and built on community."
+      ],
+      "adviceHeading": "Special Message / Advice for Startup Business Owners",
+      "advice": [
+        "Don’t be afraid to build in the blind spots of traditional industries. The systemic gaps that mainstream institutions overlook are exactly where the greatest opportunities for innovation lie. Trust your lived experience, stay obsessively close to the communities you serve, and let the real-world impact of your product speak for itself"
+      ]
+    }
+  ]
+}

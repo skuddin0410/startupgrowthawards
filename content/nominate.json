@@ -1,0 +1,19 @@
+{
+  "title": "Nominate",
+  "heading": "Nominate a Canadian Startup Leader",
+  "intro": "Do you know a founder, innovator, or ecosystem builder who deserves national recognition? Tell us their story. Nominations are free, open to all, and evaluated purely on merit.",
+  "stepsHeading": "Nomination Instructions",
+  "steps": [
+    "Choose the award category that best matches the nominee’s achievements and impact.",
+    "Complete the nomination form with the nominee’s name, company, and contact information.",
+    "Write a compelling description of the nominee’s contributions, impact, and why they deserve recognition (minimum 300 words).",
+    "Submit any supporting materials, links, or media that help bring the nominee’s story to life.",
+    "Hit submit. Our team will confirm receipt within 5 business days."
+  ],
+  "image": {
+    "src": "nominate-award-presentation.webp",
+    "alt": "Two men holding a framed award certificate at an awards night",
+    "w": 1200,
+    "h": 1200
+  }
+}

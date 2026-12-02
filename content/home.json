@@ -1,0 +1,80 @@
+{
+  "title": "Canada’s Premier Startup Awards Program",
+  "what": {
+    "heading": "What Are the Startup Growth Awards",
+    "text": [
+      "The Startup Growth Business Awards is Canada’s national recognition program for the most innovative, impactful, and inspiring startup founders in the country. We celebrate the builders who are doing the hard work raising capital, scaling teams, solving real problems, and proving that Canadian innovation belongs on the world stage."
+    ],
+    "tagline": "This award program is a movement, and it starts with a nomination.",
+    "image": {
+      "src": "home-community-gathering.webp",
+      "alt": "A large group of founders and ecosystem leaders at a Canada Startup Association gathering",
+      "w": 1200,
+      "h": 786
+    },
+    "counters": [
+      {
+        "value": "1200+",
+        "label": "Active startups and ecosystem leaders in our network"
+      },
+      {
+        "value": "12",
+        "label": "Award categories recognizing the full depth of the startup ecosystem"
+      },
+      {
+        "value": "13",
+        "label": "A national awards ceremony reaching founders coast to coast across Canada’s provinces."
+      }
+    ],
+    "images": [
+      {
+        "src": "home-founders-team.webp",
+        "alt": "A startup team gathered around a laptop",
+        "w": 1080,
+        "h": 1080
+      },
+      {
+        "src": "home-awards-night-winners.webp",
+        "alt": "Award winners on stage holding their certificates",
+        "w": 1200,
+        "h": 1200
+      }
+    ]
+  },
+  "why": {
+    "heading": "Why the Awards Matter",
+    "subheading": "Recognition Can Change Everything",
+    "text": [
+      "Canada has thousands of world-class startup founders. But visibility, credibility, and recognition remain scarce resources. The Startup Growth Business Awards exist to change that.",
+      "When a founder is recognized nationally, three things happen:"
+    ],
+    "outcomes": [
+      "Their story reaches investors, customers, and partners who were not yet paying attention.",
+      "Their team feels the pride and validation that fuels the next phase of growth.",
+      "The next generation of founders sees that success in Canada is possible — and is inspired to begin."
+    ],
+    "closing": "Recognition is not a reward for success. It is a catalyst for the next level of it."
+  },
+  "categories": {
+    "heading": "Meet All Categories of Impact",
+    "button": {
+      "label": "Explore More",
+      "url": "/apply-now/"
+    }
+  },
+  "nominate": {
+    "heading": "Nominate a Canadian Startup Leader",
+    "text": "Nominating a deserving small business is easy! Follow our simple step-by-step guide to submit your nomination and help us celebrate the incredible contributions of outstanding businesses. Your nomination can make a difference.",
+    "button": {
+      "label": "Nominate Now",
+      "url": "/nominate/"
+    },
+    "tagline": "This award program is a movement, and it starts with a nomination.",
+    "image": {
+      "src": "home-award-presentation.webp",
+      "alt": "An award being presented on the red carpet at a CanadianSME awards night",
+      "w": 1600,
+      "h": 1066
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Sponsorship Options",
+  "deliversHeading": "What Your Sponsorship Delivers",
+  "images": [
+    {
+      "src": "sponsorship-award-presentation-1.webp",
+      "alt": "Three people with a framed award certificate at an awards night",
+      "w": 1200,
+      "h": 1200
+    },
+    {
+      "src": "sponsorship-award-presentation-2.webp",
+      "alt": "Three guests on the red carpet at an awards night",
+      "w": 1200,
+      "h": 1200
+    },
+    {
+      "src": "sponsorship-award-presentation-3.webp",
+      "alt": "Award winners holding a certificate at an awards night",
+      "w": 1200,
+      "h": 1200
+    }
+  ],
+  "packagesHeading": "Sponsorship Package Listings",
+  "tiers": [
+    {
+      "name": "Presenting Partner",
+      "flag": "EXCLUSIVE",
+      "price": "$18,000",
+      "description": "The Presenting Partner is the exclusive title sponsor of the Startup Growth Business Awards 2026. Only one organization may hold this position. As Presenting Partner, your brand is inseparable from the awards itself — in every announcement, every piece of media coverage, and every touchpoint across the event lifecycle.",
+      "button": {
+        "label": "Register Now",
+        "url": "/contact-us/"
+      },
+      "benefitsHeading": "Benefits include:",
+      "benefits": [
+        "Exclusive title recognition: “Startup Growth Business Awards 2026, Presented by [Your Brand]”",
+        "3–5 minute welcome address or keynote during the awards ceremony (live or pre-recorded)",
+        "60–90 second brand video featured prominently during the ceremony",
+        "Opportunity to present a premier award category live or pre-recorded",
+        "Premium social media spotlight campaign before and after the event",
+        "Logo and backlink included in all official email campaigns and event registrations",
+        "Top-tier logo placement on the awards website, on the event screens, and all key digital creatives",
+        "Mention in the official press release and all post-event recap content"
+      ]
+    },
+    {
+      "name": "Growth Partner",
+      "flag": "",
+      "price": "$15,000",
+      "description": "The Growth Partner package is designed for brands that want significant visibility and a meaningful role in the awards program. As a Growth Partner, your organization is recognized as a key driver of Canada’s Startup ecosystem.",
+      "button": {
+        "label": "Register Now",
+        "url": "/contact-us/"
+      },
+      "benefitsHeading": "Benefits include:",
+      "benefits": [
+        "Recognition as Growth Partner across the awards website, ceremony materials, and digital creatives",
+        "Opportunity to present a premier award category live or pre-recorded",
+        "60–90 second brand video featured during the award ceremony",
+        "Sponsored social media posts before and after the event",
+        "Logo and backlink in all official email campaigns and event registrations",
+        "Mention in press release and post-event recap content",
+        "Prominent logo placement on the awards website, on the event screens, and digital certificates"
+      ]
+    },
+    {
+      "name": "Catalyst Partner",
+      "flag": "",
+      "price": "$10,000",
+      "description": "For organizations that want to associate their brand with startup growth and momentum. The Catalyst Partner package delivers strong brand visibility across digital, social, and event channels.",
+      "button": {
+        "label": "Register Now",
+        "url": "/contact-us/"
+      },
+      "benefitsHeading": "Benefits include:",
+      "benefits": [
+        "Recognition as Catalyst Partner on the awards website and digital materials",
+        "Logo placement on the awards website and on the event screens",
+        "Group sponsor recognition during the award ceremony",
+        "Premium social media spotlight campaign before and after the event",
+        "Brand mention in selected email communications",
+        "Opportunity to present a premier award category (live or pre-recorded)",
+        "Opportunity to share a congratulatory message during the event",
+        "Mention in press release and post-event recap content",
+        "Inclusion in the official sponsors list across all awards platforms"
+      ]
+    },
+    {
+      "name": "Community Partner",
+      "flag": "",
+      "price": "$8,000",
+      "description": "Rooted in collaboration and genuine support for the Startup ecosystem. The Community Partner package is ideal for organizations that want to show up for founders in a meaningful, visible way.",
+      "button": {
+        "label": "Register Now",
+        "url": "/contact-us/"
+      },
+      "benefitsHeading": "Benefits include:",
+      "benefits": [
+        "Recognition as Community Partner of the Startup Growth Business Awards",
+        "Logo placement on the awards website under Community Partners",
+        "Brand mention during the award ceremony, community acknowledgment",
+        "Inclusion in community-focused email communications",
+        "Social media thank-you mention highlighting community impact",
+        "Opportunity to share a short community message or quote during the event",
+        "Logo inclusion in post-event recap and community highlights",
+        "Mention in press release and post-event recap content",
+        "Opportunity to present a premier award category (live or pre-recorded)"
+      ]
+    },
+    {
+      "name": "Category Champion Partner",
+      "flag": "",
+      "price": "$5,000",
+      "description": "For brands that want to make their support targeted, specific, and highly visible. The Category Champion Partner receives exclusive naming rights to one of our ten award categories — your brand becomes permanently associated with that category throughout the entire awards cycle.",
+      "button": {
+        "label": "Register Now",
+        "url": "/contact-us/"
+      },
+      "benefitsHeading": "Benefits include:",
+      "benefits": [
+        "Exclusive naming rights to one award category (e.g., “Excellence in Tech & AI Award, presented by [Your Brand]”)",
+        "Logo placement alongside the sponsored category on the awards website",
+        "Brand mention during the award announcement for that category",
+        "Opportunity to present the category winner live or pre-recorded",
+        "Logo featured on the category digital certificate or trophy",
+        "Social media shout-out tagging your brand alongside the category winner announcement",
+        "Brand inclusion in all email communications related to that category",
+        "Post-event recognition in the official awards recap",
+        "Mention in press release and post-event recap content"
+      ]
+    }
+  ]
+}

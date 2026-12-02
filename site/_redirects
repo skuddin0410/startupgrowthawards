@@ -1,0 +1,14 @@
+# Netlify redirects. Anything not listed and not a real file gets the 404 page.
+
+# Old WordPress entry points
+/wp-admin/*      /   301
+/wp-login.php    /   301
+/home/           /   301
+/contact/        /contact-us/            301
+/about/          /about-us/              301
+/sponsorship/    /sponsorship-options/   301
+/apply/          /apply-now/             301
+
+# Everything else from WordPress (feeds, the JSON API, uploads, and the spam posts that were
+# published under /2024/... and /2026/...) must answer "not found", never the homepage.
+/*   /404.html   404

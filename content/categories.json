@@ -1,0 +1,161 @@
+{
+  "title": "Apply Now",
+  "categories": [
+    {
+      "slug": "startup-founder-of-the-year",
+      "name": "Startup Founder of the Year",
+      "eligibility": "Eligibility: Open to any Canadian startup founder, regardless of industry, province, or stage.",
+      "description": "Our most prestigious honour. This award celebrates an exceptional Canadian founder whose vision, relentless execution, and leadership have set new benchmarks for what a startup can achieve. The winner of this category is a builder who others look to — not just in their industry, but across the entire startup community.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-startup-founder-of-the-year.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "emerging-startup-award",
+      "name": "Emerging Startup Award",
+      "eligibility": "Eligibility: Open to founders or startups that have been operating for three years or fewer.",
+      "description": "Canada’s Startup ecosystem is powered by early-stage founders who are just beginning to change the game. This award recognizes an emerging founder or startup showing strong momentum, clear product-market fit, and the drive that signals a breakout trajectory. Typically open to founders who have been building for three years or fewer.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-emerging-startup-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "startup-women-of-the-year-award",
+      "name": "Startup Women of the Year Award",
+      "eligibility": "Eligibility: Open to female-identifying founders or co-founders of Canadian startups.",
+      "description": "This award celebrates a female founder who is breaking barriers, defying expectations, and building a business that others said couldn’t be done. She is not just succeeding as a founder — she is creating a path that other women can walk behind her.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-startup-women-of-the-year-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "excellence-in-tech-ai-award",
+      "name": "Excellence in Tech & AI Award",
+      "eligibility": "Eligibility: Open to any Canadian founder or company applying technology or AI to drive meaningful change.",
+      "description": "Artificial intelligence, machine learning, and emerging technology are reshaping every industry. This award recognizes a founder who is using technology not just to build a better product, but to fundamentally reshape an industry, expand access, and demonstrate what is possible at the intersection of innovation and purpose.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-excellence-in-tech-ai-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "black-founder-of-the-year-award",
+      "name": "Black Founder of the Year Award",
+      "eligibility": "Eligibility: Open to startups founded or co-founded by a Black Canadian entrepreneur.",
+      "description": "This award recognizes a startup by a Black founder that is driving real innovation, solving meaningful problems, and building toward a scalable future. It honours the resilience, creativity, and vision of Black entrepreneurs who are shaping Canada’s innovation economy — often while navigating systemic barriers that make their achievements even more remarkable.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-black-founder-of-the-year-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "community-impact-award",
+      "name": "Community Impact Award",
+      "eligibility": "Eligibility: Open to any Canadian startup that can demonstrate measurable community impact alongside commercial performance.",
+      "description": "Not every startup is built to disrupt a market. Some are built to strengthen a community. This award celebrates a startup or founder creating measurable, meaningful social impact while simultaneously building a thriving commercial business — proving that purpose and profit are not mutually exclusive.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-community-impact-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "young-startup-founder-award",
+      "name": "Young Startup Founder Award",
+      "eligibility": "Eligibility: Open to Canadian startup founders who are below 30 years of age.",
+      "description": "Canada’s next generation of innovation is already here. This award celebrates founders under the age of 30 who are thinking globally, moving fast, and building businesses that their peers and mentors alike cannot help but respect. Age is no barrier to impact.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-young-startup-founder-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "immigrant-founder-award",
+      "name": "Immigrant Founder Award",
+      "eligibility": "Eligibility: Open to Canadian startup founders who immigrated to Canada.",
+      "description": "Some of Canada’s most transformative startups were built by founders who arrived in this country with skills and passion to build a new life. This award honours an immigrant founder who embraced the challenge of building a new life and a new business in Canada — and succeeded on both counts.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-immigrant-founder-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "startup-of-the-year-sme",
+      "name": "Startup of the Year (SME)",
+      "eligibility": "Eligibility: Open to Canadian startups that have been operating for three or more years and can demonstrate strong business performance.",
+      "description": "This award recognizes a high-performing startup that has achieved strong growth metrics, demonstrated clear product-market fit, built a solid operational foundation, and established a credible path toward long-term scale. This is the award for the founder who is no longer just surviving — they are thriving.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-startup-of-the-year-sme.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "ecosystem-builder-award",
+      "name": "Ecosystem Builder Award",
+      "eligibility": "Eligibility: Open to any individual, organization, or institution that has made a measurable contribution to strengthening Canada’s startup ecosystem.",
+      "description": "Canadian Startup ecosystem is not built in isolation. Investors, mentors, accelerator leaders, educators and community champions have been on the forefront to support the growth. This award, our highest honor, recognizes a leader who offered invaluable time and expertise to help startups excel.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-ecosystem-builder-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "peoples-choice-award",
+      "name": "People Choice award for most innovative startup of the year.",
+      "eligibility": "Eligibility: Open to any Canadian startup that has launched an innovative product, service, or technology.",
+      "description": "This award celebrates the startup that has captured the imagination and support of the broader community through outstanding innovation, creativity, and market potential. Selected through a public voting process, it recognizes the startup that has inspired customers, peers, and supporters while demonstrating a bold vision for the future. The People’s Choice Award reflects the voice of the startup ecosystem and celebrates innovation that resonates beyond the boardroom.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-peoples-choice-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    },
+    {
+      "slug": "most-impactful-startup-award",
+      "name": "Most Impactful Startup Award",
+      "eligibility": "Eligibility: Open to any Canadian startup that has created measurable social, economic, environmental, or industry impact through its products, services, or technology.",
+      "description": "This award recognizes a startup that is creating meaningful and measurable impact through its products, services, or technology. Whether improving lives, transforming industries, strengthening communities, or addressing significant global challenges, the winner demonstrates that business success and positive impact can go hand in hand. This award celebrates startups whose innovation is making a lasting difference for customers, society, and the future.",
+      "status": "Nominations Closed",
+      "image": {
+        "src": "category-most-impactful-startup-award.webp",
+        "alt": "",
+        "w": 1080,
+        "h": 1080
+      }
+    }
+  ]
+}

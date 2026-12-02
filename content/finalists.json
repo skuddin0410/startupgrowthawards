@@ -1,0 +1,293 @@
+{
+  "title": "Finalists",
+  "groups": [
+    {
+      "category": "startup-founder-of-the-year",
+      "entries": [
+        {
+          "name": "Mohammad Doostmohammadi",
+          "role": "Founder & CEO of pH7 Technologies",
+          "url": "https://ph7technologies.com/"
+        },
+        {
+          "name": "Mina Mitry",
+          "role": "CEO & Co-Founder of Kepler Communications",
+          "url": "https://kepler.space/"
+        },
+        {
+          "name": "Soroush Karimzadeh",
+          "role": "CEO of Novarc Technologies Inc.",
+          "url": "https://www.novarctech.com"
+        },
+        {
+          "name": "Conner Tidd",
+          "role": "Co-Founder & CEO of Just Vertical",
+          "url": "https://commercial.justvertical.com"
+        },
+        {
+          "name": "Mahya Khaki",
+          "role": "Founder & CEO at AiVALON Health Technologies Inc.",
+          "url": "https://www.aivalon.ai/"
+        }
+      ]
+    },
+    {
+      "category": "emerging-startup-award",
+      "entries": [
+        {
+          "name": "Ehsan Velayati",
+          "role": "CEO of AlloWide Health Inc",
+          "url": "https://allowidehealth.com/"
+        },
+        {
+          "name": "Aline Gouveia",
+          "role": "Co-Founder & Chief Financial Officer (CFO) of Aeronova Advanced Materials",
+          "url": "https://aeronovamaterials.com/"
+        },
+        {
+          "name": "Ashley Hayes",
+          "role": "Founder & CEO at InvisiGlobe Inc.",
+          "url": "https://www.invisiglobe.com"
+        },
+        {
+          "name": "Jessica Glowacki",
+          "role": "Founder of EH! Canada's Social Network",
+          "url": "https://tlmx.ca/"
+        },
+        {
+          "name": "Kemi Bolatito",
+          "role": "CEO of Rolla",
+          "url": "https://getrolla.com"
+        }
+      ]
+    },
+    {
+      "category": "startup-women-of-the-year-award",
+      "entries": [
+        {
+          "name": "Erin Bury",
+          "role": "Co-founder and CEO of Willful",
+          "url": "https://www.willful.co/"
+        },
+        {
+          "name": "Nicky Senyard",
+          "role": "CEO of Fintel Connect Technologies Inc.",
+          "url": "https://www.fintelconnect.com/"
+        },
+        {
+          "name": "Cristina Carpio",
+          "role": "CEO, Founder of Evolve Media Group",
+          "url": "https://evolvemediagroup.ca/"
+        },
+        {
+          "name": "Katherine Li",
+          "role": "Co Founder & Chief Operating Officer at Pulse FX Corp",
+          "url": "http://www.pulsefx.com"
+        },
+        {
+          "name": "Inara Lalani",
+          "role": "Co-Founder & CEO at femtherapeutics",
+          "url": "http://www.femtherapeutics.com"
+        }
+      ]
+    },
+    {
+      "category": "excellence-in-tech-ai-award",
+      "entries": [
+        {
+          "name": "Ameneh Madjd",
+          "role": "Co-founder & COO, D2Type Health Inc.",
+          "url": "http://www.d2type.com"
+        },
+        {
+          "name": "Philippe Benjamin-Duranceau",
+          "role": "Co-founder, COO of BrainScores",
+          "url": "https://brainscores.ai/"
+        },
+        {
+          "name": "Apurav Chauhan",
+          "role": "CEO of Cerosk",
+          "url": "https://cerosk.com"
+        },
+        {
+          "name": "Ali Basij",
+          "role": "Founder and CEO of instaHOP, operated by HOP Experiences Corporation",
+          "url": "https://www.instahop.com"
+        },
+        {
+          "name": "Jennifer Ai",
+          "role": "Founder and CEO of Leopard AI Inc.",
+          "url": "https://www.leopardai.ca"
+        }
+      ]
+    },
+    {
+      "category": "black-founder-of-the-year-award",
+      "entries": []
+    },
+    {
+      "category": "community-impact-award",
+      "entries": [
+        {
+          "name": "DoorStep Dental inc",
+          "role": "",
+          "url": "http://www.doorstepdentalinc.com"
+        },
+        {
+          "name": "Taste the City",
+          "role": "",
+          "url": "http://tastethecity.ca"
+        },
+        {
+          "name": "KnowMediQ - Healthcare Technologies Inc",
+          "role": "",
+          "url": "https://www.knomwediq.ca"
+        },
+        {
+          "name": "Enabled Talent",
+          "role": "",
+          "url": "http://www.enabledtalent.com"
+        },
+        {
+          "name": "Toronto Business Development Centre",
+          "role": "",
+          "url": "http://tbdc.com"
+        }
+      ]
+    },
+    {
+      "category": "young-startup-founder-award",
+      "entries": []
+    },
+    {
+      "category": "immigrant-founder-award",
+      "entries": [
+        {
+          "name": "Yogesh Abichandani (Saahil)",
+          "role": "Founder & CEO of Hello Gubby",
+          "url": "https://www.hellogubby.ai/"
+        },
+        {
+          "name": "Victoria Xu",
+          "role": "CEO of miRoncol Health",
+          "url": "https://mironcol.com"
+        },
+        {
+          "name": "William Fan",
+          "role": "Founder & CEO of Emobility Energy",
+          "url": "https://emobily.com/"
+        },
+        {
+          "name": "Ali Basij",
+          "role": "Founder and CEO of HOP EXPERIENCES CORPORATION",
+          "url": "https://www.instahop.com/"
+        },
+        {
+          "name": "Cristina Carpio",
+          "role": "CEO, Founder of Evolve Media Group",
+          "url": "https://evolvemediagroup.ca/"
+        }
+      ]
+    },
+    {
+      "category": "startup-of-the-year-sme",
+      "entries": [
+        {
+          "name": "Cinareo",
+          "role": "",
+          "url": "http://www.cinareo.com"
+        },
+        {
+          "name": "Defense Station",
+          "role": "",
+          "url": "https://defencestation.com/"
+        },
+        {
+          "name": "ZestXT Corp., Inc.",
+          "role": "",
+          "url": "https://www.zestxtcorp.com/"
+        }
+      ]
+    },
+    {
+      "category": "ecosystem-builder-award",
+      "entries": [
+        {
+          "name": "Marat Ressin",
+          "role": "President of York Entrepreneurship Development Institute",
+          "url": "https://yedi.ca/"
+        },
+        {
+          "name": "Alexandra Kapelos-Peters",
+          "role": "Founder & CEO at Cansulta",
+          "url": "https://www.cansulta.com"
+        },
+        {
+          "name": "Erum Zehra",
+          "role": "Founder of MuslimMoms.Ca",
+          "url": "http://muslimmoms.ca/"
+        }
+      ]
+    },
+    {
+      "category": "peoples-choice-award",
+      "entries": [
+        {
+          "name": "Cansulta",
+          "role": "",
+          "url": "https://www.cansulta.com"
+        },
+        {
+          "name": "HOP EXPERIENCES CORPORATION",
+          "role": "",
+          "url": "https://www.instahop.com/"
+        },
+        {
+          "name": "FLIK Industries",
+          "role": "",
+          "url": "http://flikfx.com/"
+        },
+        {
+          "name": "IRefer Club",
+          "role": "",
+          "url": "http://www.ireferclub.com"
+        },
+        {
+          "name": "Somanai Energy Lounge",
+          "role": "",
+          "url": "http://www.somanai.ca"
+        }
+      ]
+    },
+    {
+      "category": "most-impactful-startup-award",
+      "entries": [
+        {
+          "name": "Neptune Nanotechnologies",
+          "role": "",
+          "url": "http://www.neptunenano.com"
+        },
+        {
+          "name": "Wiremi",
+          "role": "",
+          "url": "https://wiremi.ca/"
+        },
+        {
+          "name": "D2Type Health Inc.",
+          "role": "",
+          "url": "http://www.d2type.com"
+        },
+        {
+          "name": "Hello Gubby",
+          "role": "",
+          "url": "https://www.hellogubby.ai/"
+        },
+        {
+          "name": "Mascotica ID (M.ID)",
+          "role": "",
+          "url": "https://mascoticaid.com/"
+        }
+      ]
+    }
+  ]
+}

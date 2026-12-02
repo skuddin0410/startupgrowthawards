@@ -1,0 +1,25 @@
+{
+  "title": "Contact Us",
+  "social": [
+    {
+      "label": "Linkedin",
+      "url": "https://www.linkedin.com/company/startup-growth-magazine"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/people/Startup-Growth-Business-Magazine/61586443961756/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/startupgrowthmagazine/"
+    },
+    {
+      "label": "Twitter",
+      "url": ""
+    },
+    {
+      "label": "Youtube",
+      "url": ""
+    }
+  ]
+}
