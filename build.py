@@ -277,7 +277,7 @@ def programme_actions():
             f'<p class="event-line">{md(hero["event"])}</p>')
 
 
-def page_head(title, programme=False, lede_text=None):
+def page_head(title, programme=False, lede_text=None, after=""):
     """Title block for inner pages. programme=True repeats the awards tagline, intro and buttons,
     as the live site did on About, Judging Panel, Sponsorship and Contact."""
     hero = SITE["hero"]
@@ -293,6 +293,7 @@ def page_head(title, programme=False, lede_text=None):
 <h1>{e(title)}</h1>
 {lede}
 {extra}
+{after}
 </div></section>"""
 
 
@@ -615,19 +616,26 @@ def page_sponsorship():
 
 
 def page_apply():
-    cards = "\n".join(f"""<article class="category" id="{e(c['slug'])}">
+    cats = CATEGORIES["categories"]
+    # When every category has the same status, say it once under the title instead of twelve times.
+    statuses = {c["status"] for c in cats}
+    shared = statuses.pop() if len(statuses) == 1 else ""
+    after = f'<p class="page-status"><span class="status">{e(shared)}</span></p>' if shared else ""
+    rows = []
+    for c in cats:
+        own = "" if shared else f'\n<p><span class="status">{e(c["status"])}</span></p>'
+        rows.append(f"""<article class="category" id="{e(c['slug'])}">
 {framed(c['image'])}
-<div class="category-body">
 <h2 class="award">{e(c['name'])}</h2>
+<div class="category-body">
 <p class="eligibility">{md(c['eligibility'])}</p>
-<p>{md(c['description'])}</p>
-<p><span class="status">{e(c['status'])}</span></p>
+<p>{md(c['description'])}</p>{own}
 </div>
-</article>""" for c in CATEGORIES["categories"])
-    return f"""{page_head(CATEGORIES['title'])}
+</article>""")
+    return f"""{page_head(CATEGORIES['title'], after=after)}
 <section class="section section-flush">
 <div class="wrap categories">
-{cards}
+{chr(10).join(rows)}
 </div>
 </section>"""
 

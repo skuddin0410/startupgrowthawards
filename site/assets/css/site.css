@@ -284,12 +284,16 @@ strong { font-weight: 600; color: var(--white); }
 .band .tier-benefits li { border-top-color: var(--graphite); }
 .tier-benefits li::before { content: ""; position: absolute; left: 0.1rem; top: 1.2rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--gold); }
 
-/* ---------- apply now ---------- */
-.categories { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.category { display: flex; flex-direction: column; background: var(--ink-raised); border: 1px solid var(--graphite); border-radius: 10px; overflow: hidden; scroll-margin-top: 6.5rem; }
-.category .photo img { border-radius: 0; aspect-ratio: 5 / 2; object-fit: cover; object-position: 50% 30%; }
-.category-body { padding: 1.5rem 1.6rem 1.75rem; }
-.category-body p { font-size: 1rem; }
+/* ---------- apply now: one award per row, picture left, text in a reading column ---------- */
+.page-status { margin: 1.25rem 0 0; }
+.categories { max-width: 58rem; margin-left: max(1.25rem, (100% - var(--wrap)) / 2); }
+.category { display: grid; grid-template-columns: 10rem minmax(0, 1fr); grid-template-areas: "photo name" "photo body"; column-gap: clamp(1.5rem, 4vw, 2.75rem); align-items: start; padding-block: clamp(2rem, 4vw, 2.75rem); border-top: 1px solid var(--graphite); scroll-margin-top: 6.5rem; }
+.category:first-child { border-top: 0; padding-top: clamp(1rem, 2vw, 1.5rem); }
+.category .photo { grid-area: photo; }
+.category .photo img { aspect-ratio: 1; object-fit: cover; }
+.category .award { grid-area: name; font-size: 1.5rem; margin: 0 0 0.6rem; }
+.category-body { grid-area: body; }
+.category-body p { max-width: var(--measure); }
 .category-body p:last-child { margin-bottom: 0; }
 
 /* ---------- nominate, forms, contact ---------- */
@@ -332,7 +336,7 @@ strong { font-weight: 600; color: var(--white); }
   .hero-grid, .split, .cta, .winner, .tier, .contact, .index { grid-template-columns: minmax(0, 1fr); }
   .winner-photo { position: static; max-width: 20rem; }
   .jump { top: 4.75rem; }
-  .groups, .categories { grid-template-columns: minmax(0, 1fr); }
+  .groups { grid-template-columns: minmax(0, 1fr); }
   .cards-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -344,6 +348,9 @@ strong { font-weight: 600; color: var(--white); }
   .stat { display: flex; align-items: baseline; gap: 1rem; padding: 1.1rem 1.25rem; }
   .stat-label { margin-top: 0; }
   .portrait { width: 11rem; }
+  .category { grid-template-columns: 4.5rem minmax(0, 1fr); grid-template-areas: "photo name" "body body"; column-gap: 1rem; align-items: center; }
+  .category .award { font-size: 1.25rem; margin: 0; }
+  .category-body { margin-top: 1rem; }
   .index-list { columns: 1; }
   .footer-grid { grid-template-columns: minmax(0, 1fr); }
 }
