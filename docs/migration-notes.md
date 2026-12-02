@@ -20,11 +20,12 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 
 ## Left behind on purpose
 
-- **All 399 WordPress posts.** One is the default "Hello world", one is a test post, and the rest are casino
+- **All 399 WordPress posts.** Apart from the default "Hello world" and a test post, the post list is casino
   and betting spam in many languages, published most days from 1 November 2026 up to the day of the copy.
+  None of it was opened or copied.
 - Site search (nine pages do not need it).
 - All theme and plugin code. The new pages total about 115 KB of HTML against 1.1 MB before.
-- 80 media library files that no page uses. They are listed in `docs/wp-media-library.csv`.
+- 83 media library files that no page uses. They are listed in `docs/wp-media-library.csv`.
 
 ## Changed
 
