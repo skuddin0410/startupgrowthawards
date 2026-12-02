@@ -345,6 +345,8 @@ strong { font-weight: 700; }
   .footer-about { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
+  h1, h2 { font-stretch: 108%; }
+  .winner-body h2 { font-size: 1.9rem; }
   .figures, .outcomes, .photo-row { grid-template-columns: minmax(0, 1fr); }
   .tiles { gap: 0.8rem; }
   .tile-name { left: 0.8rem; right: 0.8rem; bottom: 0.8rem; }

@@ -81,7 +81,9 @@ Contact Us and Nominate embed the existing Fillout forms (`forms.canadiansme.ca`
 
 ## Design in one paragraph
 
-Black, gold `#F6AA32` and red `#ED3237` from the logo; Red Hat Display for headings, Nunito for body, as on
-the old site. Every award name sits on the same black-and-gold "plaque" (`.plaque`). The red strip marks the
-current page in the navigation and carries the AGAZ Summit line. Tokens are CSS variables at the top of
-`site/assets/css/site.css`.
+"Gala night": the site is staged like an awards evening. A black stage lit by warm spotlights, gold-foil
+headings, a red carpet for calls to action, and photographs in thin offset gold frames. The 2026 winners'
+portraits move across the homepage banner, and a laurel wreath marks a winner wherever one is named.
+Brand colours are the logo's gold `#F6AA32` and red `#ED3237` on black. Type is Archivo (headings use its
+expanded width) with Instrument Serif for statements and quotes; both are self-hosted in
+`site/assets/fonts/`. Tokens are CSS variables at the top of `site/assets/css/site.css`.

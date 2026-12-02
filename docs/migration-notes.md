@@ -29,7 +29,9 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 
 ## Changed
 
-- Layout refreshed; brand, page order and wording kept.
+- Redesigned as a "gala night" theme chosen by the owner: dark stage, gold-foil headings, red-carpet
+  sections, framed photography. Logo, brand colours, page order and wording kept. Fonts changed from
+  Red Hat Display and Nunito to Archivo and Instrument Serif.
 - Three mechanical fixes to copy: "community acknowledgment acknowledgment" (Community Partner benefits) is
   now "community acknowledgment"; the winners heading "D2Type Health Inc.," lost its trailing comma;
   "Nomination Instructions :" lost the stray space and colon.
@@ -38,7 +40,7 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
 
 ## Added
 
-- Homepage: a list of the 2026 winners in the banner, and the 12 categories as a grid under
+- Homepage: the 2026 winners' portraits moving across the banner, and the 12 categories as a grid under
   "Meet All Categories of Impact". Both use content that was already on other pages.
 - Finalists: a "Winner" tag on the entry that won each category, linking to the Winners page.
 - Page titles, meta descriptions, link-preview image, image alt text, a 404 page.

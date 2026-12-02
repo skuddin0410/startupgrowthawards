@@ -6,14 +6,14 @@
 
 **Architecture:** `content/*.json` holds every piece of copy as data. `build.py` (Python 3 standard library only) renders `site/<slug>/index.html` from that data with shared header/footer templates. `site/` is committed and deployable as-is; `tests/check_site.py` verifies it.
 
-**Tech Stack:** HTML, CSS, vanilla JS, Python 3 (stdlib) for the optional generator and the checks. Fonts self-hosted (Red Hat Display, Nunito variable woff2). Netlify-style `_redirects` / `_headers`.
+**Tech Stack:** HTML, CSS, vanilla JS, Python 3 (stdlib) for the optional generator and the checks. Fonts self-hosted (Archivo variable, Instrument Serif; the first build used Red Hat Display and Nunito). Netlify-style `_redirects` / `_headers`.
 
 **Spec:** `docs/superpowers/specs/2026-12-02-static-rebuild-design.md`
 
 ## Global Constraints
 
 - URLs: `/`, `/about-us/`, `/finalists/`, `/winners/`, `/judging-panel/`, `/sponsorship-options/`, `/apply-now/`, `/nominate/`, `/contact-us/`.
-- Brand: gold `#F6AA32`, red `#ED3237`, black, white; headings Red Hat Display, body Nunito.
+- Brand: gold `#F6AA32`, red `#ED3237`, black; type Archivo and Instrument Serif (revised, see the spec's revision note).
 - Copy is carried verbatim from the live pages; nothing from WordPress posts, theme or plugins.
 - Fillout forms: contact `5fNMtwjWRAus`, nominate `cmWzSybjNhus`, domain `forms.canadiansme.ca`.
 - No runtime dependencies, no CDN assets except the Fillout embed script.
@@ -51,7 +51,7 @@
 **Interfaces:** `python3 build.py` writes all pages under `site/`; `python3 build.py --base /sub/path` prefixes internal URLs for previews hosted in a subfolder.
 
 - [ ] Shared layout: utility bar, header with nav and Apply Now, footer. One renderer per page.
-- [ ] Award names always appear on the same "plaque" component; the home hero lists the 2026 winners.
+- [ ] Award names are set in gold foil; the home banner shows the 2026 winners' portraits.
 - [ ] Run the checks: expected PASS.
 
 ### Task 4: Hosting files and handover docs

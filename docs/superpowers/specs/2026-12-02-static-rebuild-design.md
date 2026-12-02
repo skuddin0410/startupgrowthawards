@@ -79,3 +79,18 @@ outside WordPress is urgent.
 - "Privacy Policy" in the footer has no destination on the live site.
 - YouTube and Twitter are listed without links.
 - WordPress should be locked down or switched off; passwords rotated.
+
+## Revision, same day: full visual redesign
+
+The owner rejected the first layout as dated, plain, too small and badly spaced, and chose a "gala night"
+direction: dark stage, gold-foil lettering, red-carpet accents, large photographs of the real winners.
+What changed against the sections above:
+
+- Fonts are now Archivo (expanded width for headings) and Instrument Serif (statements, quotes), replacing
+  Red Hat Display and Nunito. Logo and brand colours are unchanged.
+- The whole site is dark. Forms sit on an ivory panel because the embedded Fillout forms are light.
+- The home banner shows the winners' portraits in a slow moving row instead of a text list.
+- Award names are set in gold foil; the "plaque" component is gone. A laurel wreath marks winners.
+- Base text is larger (17 to 20px) and sections have roughly half as much again vertical space.
+
+Content, URLs, data files, generator interface and checks are unchanged.
