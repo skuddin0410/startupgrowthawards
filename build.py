@@ -193,7 +193,7 @@ def head(path):
 <link rel="apple-touch-icon" href="{e(img_url('favicon.png'))}">
 {preloads}
 <link rel="stylesheet" href="{e(url('/assets/css/site.css'))}">
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){{d.classList.add('js');if('IntersectionObserver' in window&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('motion')}})(document.documentElement)</script>
 </head>"""
 
 
@@ -435,7 +435,7 @@ def page_about():
               "finalists": sum(len(g["entries"]) for g in FINALISTS["groups"]),
               "winners": len(WINNERS["winners"])}
     stats = "\n".join(
-        f'<li><a class="stat" href="{e(url(x["url"]))}"><span class="stat-number">{counts[x["count"]]}</span>'
+        f'<li><a class="stat" href="{e(url(x["url"]))}"><span class="stat-number" data-count="{counts[x["count"]]}">{counts[x["count"]]}</span>'
         f'<span class="stat-label">{e(x["label"])}</span></a></li>' for x in glance["items"])
     return f"""{page_head(ABOUT['title'], programme=True)}
 <section class="section">

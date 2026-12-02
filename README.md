@@ -94,6 +94,7 @@ Growth team for the PDF before changing anything visual. What the stylesheet tak
 | Awards Gold | Award names, winner marks and the one accent word in the home headline. Ink text on gold, never white. |
 | Corners | 8px buttons, 10px cards and photos, 16px large panels, fully round pills. |
 | Dark surfaces | Ink with a soft red glow from one corner for the banner, page titles and the closing panel. |
+| Motion | One system: blocks rise 20px and fade in over 0.6s. The banner comes in on load, sections as they are scrolled to, figures count up, the red rule under a heading draws itself. Off for visitors who ask for reduced motion; the site is complete without JavaScript. Rules are in the "motion" block of the stylesheet; the triggers are in `site/assets/js/site.js`. |
 
 The owner asked for the site to stay dark, so Ink is the page colour throughout and Paper is used only for
 the form panels. The 2026 winners' portraits move across the home page; a laurel marks a winner.

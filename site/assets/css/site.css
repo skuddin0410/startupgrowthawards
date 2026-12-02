@@ -131,7 +131,7 @@ strong { font-weight: 600; color: var(--white); }
 
 /* ---------- home banner: Ink with a red glow ---------- */
 .hero, .page-head { background: radial-gradient(46rem 30rem at 100% 100%, rgba(215, 38, 46, 0.35), transparent 70%), linear-gradient(135deg, #111114, #1c1c21); }
-.hero { overflow: hidden; }
+.hero, .page-head { position: relative; isolation: isolate; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: var(--gap); align-items: center; padding-block: clamp(3rem, 6vw, 5rem) clamp(2.5rem, 5vw, 4rem); }
 .hero h1 { margin-bottom: 0.45em; }
 .lede { font-size: 1.1875rem; line-height: 1.55; max-width: 34rem; margin: 0; color: var(--text); }
@@ -331,6 +331,63 @@ strong { font-weight: 600; color: var(--white); }
 .footer-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; border-top: 1px solid var(--ink-raised); padding-block: 1.25rem 1.75rem; font-size: 0.8125rem; color: var(--muted); }
 .footer-legal p { margin: 0; }
 
+/* ---------- motion ----------
+   One system, used everywhere: things rise 20px and fade in over 0.6s on the same easing curve.
+   On load the banner or page title comes in piece by piece. Further down, site.js adds .reveal to
+   blocks that start below the screen and .is-visible when they arrive. The short red rule under a
+   heading draws itself from the left. All of it sits behind the "motion" class, which the page only
+   sets when the visitor has not asked for reduced motion. */
+.progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--red); transform: scaleX(0); transform-origin: left; pointer-events: none; }
+.jump a { transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+.jump a.is-current { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  /* on load */
+  .motion .hero-copy > *, .motion .page-head > .wrap > * { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .motion .hero-copy > :nth-child(2), .motion .page-head > .wrap > :nth-child(2) { animation-delay: 0.09s; }
+  .motion .hero-copy > :nth-child(3), .motion .page-head > .wrap > :nth-child(3) { animation-delay: 0.18s; }
+  .motion .hero-copy > :nth-child(4), .motion .page-head > .wrap > :nth-child(4) { animation-delay: 0.27s; }
+  .motion .hero-copy > :nth-child(n+5), .motion .page-head > .wrap > :nth-child(n+5) { animation-delay: 0.36s; }
+  .motion .hero-photo { animation: photo-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both; }
+  .motion .parade { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.4s both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(20px); } }
+  @keyframes photo-in { from { opacity: 0; transform: translateY(20px) scale(0.96); } }
+
+  /* the red glow behind banners breathes slowly */
+  .motion .hero::before, .motion .page-head::before { content: ""; position: absolute; z-index: -1; right: -12%; bottom: -55%; width: 62%; aspect-ratio: 1.4; background: radial-gradient(closest-side, rgba(215, 38, 46, 0.34), transparent 72%); animation: glow 11s ease-in-out infinite alternate; pointer-events: none; }
+  @keyframes glow { from { transform: translate(0, 0) scale(1); opacity: 0.55; } to { transform: translate(-14%, -10%) scale(1.3); opacity: 1; } }
+
+  /* on scroll */
+  .reveal { opacity: 0; transform: translateY(20px); }
+  .reveal.is-visible { opacity: 1; transform: none; transition: opacity 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--delay, 0ms), transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) var(--delay, 0ms); }
+  .section h2:not(.award):not(.label)::after { transform-origin: left; }
+  .reveal h2::after, h2.reveal::after { transform: scaleX(0); }
+  .reveal.is-visible h2::after, h2.reveal.is-visible::after { transform: scaleX(1); transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--delay, 0ms) + 0.3s); }
+
+  /* in response to the pointer */
+  .btn { transition: background-color 0.15s, color 0.15s, border-color 0.15s, transform 0.15s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0) scale(0.98); }
+  .portrait { transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .portrait:hover { transform: translateY(-6px); }
+  .stat { transition: border-color 0.15s, transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .stat:hover { transform: translateY(-4px); }
+  .finalist .name { transition: transform 0.2s; }
+  .finalist:hover .name { transform: translateX(4px); }
+  .won .laurel { transition: transform 0.25s; }
+  .won:hover .laurel { transform: rotate(-14deg) scale(1.2); }
+  .site-nav.open { animation: menu-in 0.25s ease both; }
+  @keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 1101px) {
+  /* the red line under a menu item grows from the left */
+  .site-nav li a { position: relative; border-bottom-color: transparent !important; }
+  .site-nav li a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .site-nav li a:hover::after, .site-nav li a[aria-current="page"]::after { transform: scaleX(1); }
+}
+
 /* ---------- smaller screens ---------- */
 @media (max-width: 900px) {
   .hero-grid, .split, .cta, .winner, .tier, .contact, .index { grid-template-columns: minmax(0, 1fr); }
@@ -362,4 +419,6 @@ strong { font-weight: 600; color: var(--white); }
   .utility, .site-header, .jump, .parade, .panel, .nav-toggle { display: none; }
   body, .hero, .page-head, .band, .cta, .site-footer { background: #fff !important; color: #000 !important; }
   h1, h2, h3, h4, strong, .gold, .award { color: #000 !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .progress { display: none; }
 }

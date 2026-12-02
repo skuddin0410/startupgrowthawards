@@ -44,6 +44,10 @@ A line-by-line comparison found all 380 lines of text from the nine live pages o
   "Meet All Categories of Impact". Both use content that was already on other pages.
 - Finalists: a "Winner" tag on the entry that won each category, linking to the Winners page.
 - Page titles, meta descriptions, link-preview image, image alt text, a 404 page.
+- Animation, added on the owner's request: entrances on load, sections easing in on scroll, counting
+  figures, a reading-progress line under the header, the current award marked on the Winners page, hover
+  responses, and a cross-fade between pages in browsers that support it. All of it is skipped when the
+  visitor's device asks for reduced motion.
 - A "form not loading?" line under each embedded form, and an "Email" heading on Contact Us.
 - Judging Panel: "The judging panel has not been published on this page yet."
 - About Us, added on the owner's request (2 December 2026). Nothing here was written from scratch:
